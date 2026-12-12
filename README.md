@@ -173,7 +173,6 @@ You have AutoHotkey **v1** installed. Install **v2** from [autohotkey.com](https
 ## 💡 Tips
  
 - 🌙 **Off-peak hours** (early morning, late night) usually mean less competition for open slots.
-- 📡 Fan trackers such as **[hordeopen.com](https://hordeopen.com/)** show the current lock status and can ping you on Discord when Horde opens.
 - 👤 **One character is enough.** After the first one gets through, the lock no longer stops you creating more.
  
 <br>
